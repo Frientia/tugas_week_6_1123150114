@@ -8,6 +8,8 @@ class SplashScreen1 extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       body: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.only(top: 40, bottom: 20),
         child: Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
@@ -99,6 +101,7 @@ class SplashScreen1 extends StatelessWidget {
           ),
         ),
       ),
+    ),
     );
   }
 }
