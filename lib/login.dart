@@ -107,6 +107,23 @@ class Login extends StatelessWidget {
                     ),
                   ),
                 ),
+
+                SizedBox(height: 20,),
+
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Text("Belum punya akun? "),
+                    GestureDetector(
+                      onTap: () {},
+                      child: Text(
+                        "Daftar sekarang",
+                        style: TextStyle(color: Colors.deepPurple, fontWeight: FontWeight.bold),
+                      ),
+                    ),
+                  ],
+                ),
+
                 
               ],
             ),
