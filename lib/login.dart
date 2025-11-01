@@ -94,19 +94,26 @@ class Login extends StatelessWidget {
                   width: double.infinity,
                   child: OutlinedButton.icon(
                     onPressed: () {},
-                    icon: Image.network(
-                      'https://upload.wikimedia.org/wikipedia/commons/4/4f/Google_Logo.png',
-                      height: 20,
+                    icon: Image.asset(
+                      'assets/images/google_logo.png',
+                      height: 24,
+                      width: 24,
                     ),
-                    label: Text('Login dengan Google', style: TextStyle(color: Colors.black87)),
+                    label: Text(
+                      'Login dengan Google',
+                      style: TextStyle(color: Colors.black87),
+                    ),
                     style: OutlinedButton.styleFrom(
                       padding: EdgeInsets.symmetric(vertical: 14),
                       backgroundColor: Colors.white,
                       side: BorderSide(color: Colors.grey),
-                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
                     ),
                   ),
                 ),
+
 
                 SizedBox(height: 20,),
 
