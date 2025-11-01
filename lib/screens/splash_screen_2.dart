@@ -20,7 +20,7 @@ class SplashScreen2 extends StatelessWidget {
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
                   image: DecorationImage(
-                    image: AssetImage('assets/images/splash1.jpg'),
+                    image: AssetImage('assets/images/splash2.jpg'),
                     fit: BoxFit.cover,
                   ),
                 ),
