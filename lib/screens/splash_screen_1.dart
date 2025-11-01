@@ -23,6 +23,24 @@ class SplashScreen1 extends StatelessWidget {
                   ),
                 ),
               ),
+              const SizedBox(height: 40),
+              const Text(
+                'Welcome to My App',
+                style: TextStyle(
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.black,
+                ),
+              ),
+              const SizedBox(height: 10),
+              const Text(
+                'Forgot to bring your wallet, when you are shopping?',
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontSize: 16,
+                  color: Colors.black54,
+                ),
+              ),
             ],
           ),
         ),
