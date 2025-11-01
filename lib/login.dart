@@ -75,8 +75,39 @@ class Login extends StatelessWidget {
                   ),
                 ),
 
+                SizedBox(height: 30),
+
+                Row(
+                  children: [
+                    Expanded(child: Divider()),
+                    Padding(
+                      padding: EdgeInsets.symmetric(horizontal: 8.0),
+                      child: Text("atau"),
+                    ),
+                    Expanded(child: Divider()),
+                  ],
+                ),
+
                 SizedBox(height: 20),
 
+                SizedBox(
+                  width: double.infinity,
+                  child: OutlinedButton.icon(
+                    onPressed: () {},
+                    icon: Image.network(
+                      'https://upload.wikimedia.org/wikipedia/commons/4/4f/Google_Logo.png',
+                      height: 20,
+                    ),
+                    label: Text('Login dengan Google', style: TextStyle(color: Colors.black87)),
+                    style: OutlinedButton.styleFrom(
+                      padding: EdgeInsets.symmetric(vertical: 14),
+                      backgroundColor: Colors.white,
+                      side: BorderSide(color: Colors.grey),
+                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                    ),
+                  ),
+                ),
+                
               ],
             ),
           ),
