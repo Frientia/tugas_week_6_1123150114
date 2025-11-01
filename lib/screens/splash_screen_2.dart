@@ -53,7 +53,7 @@ class SplashScreen2 extends StatelessWidget {
                     height: 12,
                     decoration: const BoxDecoration(
                       shape: BoxShape.circle,
-                      color: Color(0xFF84A98C),
+                      color: Color(0xFFedede9),
                     ),
                   ),
                   const SizedBox(width: 10),
@@ -62,7 +62,7 @@ class SplashScreen2 extends StatelessWidget {
                     height: 12,
                     decoration: const BoxDecoration(
                       shape: BoxShape.circle,
-                      color: Color(0xFFedede9),
+                      color: Color(0xFF84A98C),
                     ),
                   ),
                   const SizedBox(width: 10),
