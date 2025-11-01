@@ -11,18 +11,18 @@ class Login extends StatelessWidget {
           child: Container(
             padding: const EdgeInsets.all(20),
             constraints: const BoxConstraints(maxWidth: 400),
-            child: const Column(
+            child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                SizedBox(height: 60,),
-                Icon(Icons.lock_outline, size: 80, color: Colors.deepPurple,),
-                SizedBox(height: 20),
-                Text('Welcome', style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold)),
-                SizedBox(height: 8),
-                Text('Silakan login untuk melanjutkan', style: TextStyle(fontSize: 14, color: Colors.grey)),
+                const SizedBox(height: 60,),
+                const Icon(Icons.lock_outline, size: 80, color: Colors.deepPurple,),
+                const SizedBox(height: 20),
+                const Text('Welcome', style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold)),
+                const SizedBox(height: 8),
+                const Text('Silakan login untuk melanjutkan', style: TextStyle(fontSize: 14, color: Colors.grey)),
 
-                SizedBox(height: 40),
-                TextField(
+                const SizedBox(height: 40),
+                const TextField(
                   keyboardType: TextInputType.emailAddress,
                   decoration: InputDecoration(
                     labelText: 'Email',
@@ -42,8 +42,41 @@ class Login extends StatelessWidget {
                   ),
                 ),
 
+                const SizedBox(height: 10),
+
+                Align(
+                  alignment: Alignment.centerRight,
+                  child: TextButton(
+                    onPressed: () {},
+                    child: const Text(
+                      'Lupa Password?', 
+                      style: TextStyle(color: Colors.blue, fontSize: 14),
+                      ),
+                  ), 
+                ),
+
+                SizedBox(height: 10),
+
+                SizedBox(
+                  width: double.infinity,
+                  height: 50,
+                  child: ElevatedButton(
+                    onPressed: () {},
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: Colors.deepPurple,
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                    ),
+                    child: const Text(
+                      'Login',
+                      style: TextStyle(fontSize: 16, color: Colors.white),
+                    ),
+                  ),
+                ),
+
                 SizedBox(height: 20),
-                
+
               ],
             ),
           ),
