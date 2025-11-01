@@ -27,7 +27,7 @@ class SplashScreen3 extends StatelessWidget {
               ),
               const SizedBox(height: 40),
               const Text(
-                'Welcome to My App',
+                'Welcome to My App 3',
                 style: TextStyle(
                   fontSize: 24,
                   fontWeight: FontWeight.bold,
@@ -36,7 +36,7 @@ class SplashScreen3 extends StatelessWidget {
               ),
               const SizedBox(height: 10),
               const Text(
-                'Forgot to bring your wallet, when you are shopping?',
+                'Get ready to start your journey, with us today!',
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 16,
